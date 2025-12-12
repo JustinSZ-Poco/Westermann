@@ -10,7 +10,7 @@ Beruf = "Fachinformatiker"
 Verheiratet = "Ja"
 Lohnstrkl = 3
 Kinder = 2
-Lohn = 2571.36
+Lohn = 2571.3
 
 
 
